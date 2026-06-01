@@ -2,7 +2,7 @@
 title: "社工：一种可被替代的成长选择"
 date: 2026-06-02
 draft: false
-categories: ["炒蒜"]
+categories: ["L'Échappée"]
 tags: ["随笔", "社工", "清华"]
 summary: "学代会结束，主席团任期结束。终于可以毫无负担地谈一谈社工。"
 ---
