@@ -49,6 +49,11 @@ paginate = 10
     url = "/categories/lechappee/"
     weight = 40
   [[menu.main]]
+    identifier = "dog-eats-chocolate"
+    name = "狗吃巧克力会死"
+    url = "/categories/dog-eats-chocolate/"
+    weight = 45
+  [[menu.main]]
     identifier = "archives"
     name = "归档"
     url = "/archives/"
